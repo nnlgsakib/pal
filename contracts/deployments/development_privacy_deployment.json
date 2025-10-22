@@ -1,0 +1,7 @@
+{
+  "network": "development",
+  "privacyProxy": "0x74E33B80BC77cdB5d49861a53913A8301CB72B4D",
+  "deployer": "0x90F8bf6A479f320ead074411a4B0e7944Ea8c9C1",
+  "timestamp": "2025-10-22T04:27:58.716Z",
+  "decoyPoolSize": "5"
+}

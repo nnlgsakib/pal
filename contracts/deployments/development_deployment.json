@@ -1,0 +1,10 @@
+{
+  "network": "development",
+  "deployer": "0x90F8bf6A479f320ead074411a4B0e7944Ea8c9C1",
+  "timestamp": "2025-10-22T03:55:42.545Z",
+  "contracts": {
+    "Entrypoint": "0xBc53027c52B0Ee6ad90347b8D03A719f30d9d7aB",
+    "AccountFactory": "0x8c634b72fF5d6A9F6a0281EEF36365E4db8bDF8d",
+    "Paymaster": "0x959306A913D041D4f634310f6aD3789cBF0e9b18"
+  }
+}
